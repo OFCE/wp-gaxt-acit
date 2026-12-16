@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "id": "ofce-wp-2026-10-en",
-  "translation_id": null,
+  "translation_id": "ofce-wp-2026-6",
   "institution": "ofce",
   "type": "working-paper",
   "media": "html",
@@ -21,7 +21,7 @@
   "jel": [],
   "region": null,
   "date_published": "2026-08-18",
-  "date_modified": "2026-12-16",
+  "date_modified": "2026-12-17",
   "url": "https://www.ofce.fr/wp/2026/10/",
   "pdf": "https://www.ofce.fr/wp/2026/10/v0/OFCEWP2026-10.pdf",
   "repo": "https://github.com/OFCE/wp-gaxt-acit/",
